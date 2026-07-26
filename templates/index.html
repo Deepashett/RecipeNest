@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecipeNest - Fresh & Healthy Recipes</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <h1>🍴 RecipeNest</h1>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#recipes">Recipes</a>
+        <a href="#chef">Chef</a>
+        <a href="#featured">Featured</a>
+        <a href="#contact">Contact</a>
+        <a href="/login">Login</a>
+        <a href="/signup">Signup</a>
+        <a href="/logout">Logout</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h2>Fresh & Healthy Recipes</h2>
+
+        <p>
+            Discover delicious homemade recipes from around the world.
+            Cook healthy, eat better and enjoy every meal.
+        </p>
+
+        <a href="#recipes" class="btn">Explore Recipes</a>
+
+    </div>
+
+</section>
+
+<section id="categories">
+
+    <h2 class="title">Recipe Categories</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/breakfast.jpg') }}" alt="Breakfast">
+            <h3>Breakfast</h3>
+            <p>Healthy breakfast recipes to start your day.</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/lunch.jpg') }}" alt="Lunch">
+            <h3>Lunch</h3>
+            <p>Quick and delicious lunch ideas.</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/dinner.jpg') }}" alt="Dinner">
+            <h3>Dinner</h3>
+            <p>Family dinner recipes full of flavour.</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/dessert.jpg') }}" alt="Dessert">
+            <h3>Desserts</h3>
+            <p>Sweet treats for every occasion.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="recipes">
+
+    <h2 class="title">Popular Recipes</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/pizza.jpg') }}" alt="Veg Pizza">
+            <h3>Veg Pizza</h3>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>30 Minutes</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/pasta.jpg') }}" alt="White Sauce Pasta">
+            <h3>White Sauce Pasta</h3>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>25 Minutes</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/sandwich.jpg') }}" alt="Veg Sandwich">
+            <h3>Veg Sandwich</h3>
+            <p>⭐⭐⭐⭐</p>
+            <p>15 Minutes</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/cake.jpg') }}" alt="Chocolate Cake">
+            <h3>Chocolate Cake</h3>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>45 Minutes</p>
+        </div>
+
+    </div>
+
+</section>
+<section id="chef">
+
+    <div class="chef-image">
+        <img src="{{ url_for('static', filename='images/chef.jpg') }}" alt="Chef Maria">
+    </div>
+
+    <div class="chef-text">
+
+        <h2>Meet Our Chef</h2>
+
+        <p>
+            Chef Maria has over 15 years of experience creating delicious recipes using fresh ingredients. She specializes in Italian cuisine, Indian cuisine, healthy recipes, and desserts that bring families together.
+        </p>
+
+        <ul>
+            <li>✔ Italian Cuisine</li>
+            <li>✔ Indian Cuisine</li>
+            <li>✔ Desserts</li>
+            <li>✔ Healthy Recipes</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<section id="featured">
+
+    <h2 class="title">Recipe of the Week</h2>
+
+    <div class="featured-container">
+
+        <div class="featured-image">
+            <img src="{{ url_for('static', filename='images/featured.webp') }}" alt="Recipe of the Week">
+        </div>
+
+        <div class="featured-content">
+
+            <h3>Grilled Vegetable Pasta</h3>
+
+            <p>
+                Enjoy a delicious and healthy pasta prepared with fresh vegetables,
+                olive oil, herbs, and creamy white sauce. This colorful dish is rich
+                in flavor, nutritious, and perfect for lunch or dinner.
+            </p>
+
+            <ul>
+                <li>🍽 Serves: 4 People</li>
+                <li>⏱ Cooking Time: 30 Minutes</li>
+                <li>⭐ Rating: 4.9/5</li>
+                <li>🥗 Healthy & Vegetarian</li>
+            </ul>
+
+            <a href="#contact" class="btn">Try This Recipe</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="tips">
+
+    <h2 class="title">Cooking Tips</h2>
+
+    <div class="tips-container">
+
+        <div class="tip">
+            <h3>🥗 Fresh Ingredients</h3>
+            <p>Always use fresh vegetables, herbs, and quality ingredients for the best flavor and nutrition.</p>
+        </div>
+
+        <div class="tip">
+            <h3>🍝 Perfect Pasta</h3>
+            <p>Cook pasta until it is al dente for a firm texture that absorbs sauces perfectly.</p>
+        </div>
+
+        <div class="tip">
+            <h3>🍰 Baking Tip</h3>
+            <p>Always preheat the oven before baking cakes and cookies for even cooking.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat">
+        <h2>500+</h2>
+        <p>Recipes</p>
+    </div>
+
+    <div class="stat">
+        <h2>1200+</h2>
+        <p>Happy Users</p>
+    </div>
+
+    <div class="stat">
+        <h2>150+</h2>
+        <p>Expert Chefs</p>
+    </div>
+
+    <div class="stat">
+        <h2>50+</h2>
+        <p>Food Awards</p>
+    </div>
+
+</section>
+<section class="reviews">
+
+    <h2 class="title">Customer Reviews</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"The recipes are simple, healthy, and delicious. My family loved them!"</p>
+            <h4>- Rahul</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"The White Sauce Pasta recipe turned out amazing. Highly recommended!"</p>
+            <h4>- Priya</h4>
+        </div>
+
+        <div class="card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>"Beautiful website with easy-to-follow recipes. I visit it every week."</p>
+            <h4>- Ananya</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="newsletter">
+
+    <h2>Subscribe to Our Newsletter</h2>
+
+    <p>Receive new recipes every week.</p>
+
+    <form action="/subscribe" method="POST">
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Enter Your Email"
+            required>
+
+        <button type="submit">Subscribe</button>
+
+    </form>
+
+</section>
+
+<section id="contact">
+
+    <h2 class="title">Contact Us</h2>
+
+    <form action="/contact" method="POST">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            required>
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Your Email"
+            required>
+
+        <textarea
+            name="message"
+            placeholder="Write your message"
+            required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+
+            <h2>RecipeNest</h2>
+
+            <p>
+                Fresh recipes for every home.<br>
+                Cook healthy, live healthy.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <p><a href="#">Home</a></p>
+            <p><a href="#categories">Categories</a></p>
+            <p><a href="#recipes">Recipes</a></p>
+            <p><a href="#featured">Featured</a></p>
+            <p><a href="#contact">Contact</a></p>
+
+        </div>
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <p>📍 Mangalore, Karnataka</p>
+            <p>📞 <a href="tel:+919876543210">+91 9876543210</a></p>
+            <p>✉ <a href="mailto:recipenest@email.com">recipenest@email.com</a></p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © 2026 RecipeNest | Designed by Deepa
+    </p>
+
+</footer>
+
+</body>
+</html>

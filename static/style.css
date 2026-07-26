@@ -1,0 +1,597 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fffaf5;
+    color:#333;
+    line-height:1.6;
+}
+
+/* =======================
+   HEADER
+======================= */
+
+header{
+    background:#ff6b35;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo h1{
+    color:white;
+    font-size:34px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffe66d;
+}
+
+/* =======================
+   HERO
+======================= */
+
+.hero{
+    height:90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("images/bg.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-text{
+    color:white;
+    width:70%;
+}
+
+.hero-text h2{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:#ff6b35;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e95b26;
+}
+
+/* =======================
+   SECTION TITLE
+======================= */
+
+.title{
+    text-align:center;
+    font-size:38px;
+    margin:70px 0 40px;
+    color:#ff6b35;
+}
+
+/* =======================
+   CARDS
+======================= */
+
+.cards{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.card{
+    width:260px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#ff6b35;
+    padding:15px;
+}
+
+.card p{
+    padding:0 15px 20px;
+}
+
+/* =======================
+   CHEF
+======================= */
+
+#chef{
+    width:90%;
+    margin:80px auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+.chef-image img{
+    width:350px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.chef-text{
+    max-width:500px;
+}
+
+.chef-text h2{
+    color:#ff6b35;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.chef-text p{
+    margin-bottom:20px;
+}
+
+.chef-text ul{
+    list-style:none;
+}
+
+.chef-text li{
+    margin:10px 0;
+}
+
+/* =======================
+   FEATURED RECIPE
+======================= */
+
+#featured{
+    width:90%;
+    margin:80px auto;
+}
+
+.featured-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.featured-image img{
+    width:420px;
+    max-width:100%;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+.featured-content{
+    max-width:500px;
+}
+
+.featured-content h3{
+    color:#ff6b35;
+    font-size:34px;
+    margin-bottom:20px;
+}
+
+.featured-content p{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.featured-content ul{
+    list-style:none;
+    margin-bottom:25px;
+}
+
+.featured-content ul li{
+    margin:10px 0;
+    font-size:18px;
+}
+/* =======================
+   COOKING TIPS
+======================= */
+
+.tips{
+    padding:70px 8%;
+}
+
+.tips-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.tip{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.tip:hover{
+    transform:translateY(-10px);
+}
+
+.tip h3{
+    color:#ff6b35;
+    margin-bottom:15px;
+}
+
+/* =======================
+   STATISTICS
+======================= */
+
+.stats{
+    background:#ff6b35;
+    color:white;
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    padding:60px 20px;
+    margin-top:70px;
+}
+
+.stat{
+    text-align:center;
+    margin:20px;
+}
+
+.stat h2{
+    font-size:45px;
+}
+
+.stat p{
+    font-size:20px;
+}
+
+/* =======================
+   REVIEWS
+======================= */
+
+.reviews{
+    padding:70px 8%;
+}
+
+.reviews .card{
+    text-align:center;
+    padding:20px;
+}
+
+.reviews h4{
+    color:#ff6b35;
+    margin-top:15px;
+}
+
+/* =======================
+   NEWSLETTER
+======================= */
+
+.newsletter{
+    background:#fff2ea;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.newsletter h2{
+    color:#ff6b35;
+    font-size:35px;
+}
+
+.newsletter p{
+    margin:20px 0;
+}
+
+.newsletter form{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.newsletter input{
+    width:350px;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.newsletter button{
+    background:#ff6b35;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.newsletter button:hover{
+    background:#e95b26;
+}
+
+/* =======================
+   CONTACT
+======================= */
+
+#contact{
+    padding:70px 8%;
+}
+
+#contact form{
+    width:500px;
+    max-width:100%;
+    margin:auto;
+}
+
+#contact input,
+#contact textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:16px;
+}
+
+#contact textarea{
+    height:150px;
+    resize:none;
+}
+
+#contact button{
+    width:100%;
+    background:#ff6b35;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#contact button:hover{
+    background:#e95b26;
+}
+
+/* =======================
+   FOOTER
+======================= */
+
+footer{
+    background:#222;
+    color:white;
+    padding:50px 8%;
+    margin-top:60px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.footer-container h2,
+.footer-container h3{
+    color:#ff6b35;
+    margin-bottom:15px;
+}
+
+.footer-container p{
+    margin:8px 0;
+}
+
+.footer-container a{
+    color:white;
+    text-decoration:none;
+}
+
+.footer-container a:hover{
+    color:#ffe66d;
+}
+
+footer hr{
+    margin:30px 0;
+    border:0;
+    border-top:1px solid #555;
+}
+
+.copyright{
+    text-align:center;
+}
+/* =======================
+   MOBILE RESPONSIVE
+======================= */
+
+@media (max-width:768px){
+
+header{
+    flex-direction:column;
+    padding:20px;
+}
+
+.logo h1{
+    font-size:28px;
+}
+
+nav{
+    margin-top:15px;
+    text-align:center;
+}
+
+nav a{
+    display:inline-block;
+    margin:8px 10px;
+}
+
+.hero{
+    height:70vh;
+}
+
+.hero-text{
+    width:90%;
+}
+
+.hero-text h2{
+    font-size:38px;
+}
+
+.hero-text p{
+    font-size:18px;
+}
+
+.btn{
+    padding:12px 25px;
+    font-size:16px;
+}
+
+/* Cards */
+
+.cards{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:90%;
+    max-width:350px;
+}
+
+/* Chef */
+
+#chef{
+    flex-direction:column;
+    text-align:center;
+}
+
+.chef-image img{
+    width:280px;
+}
+
+/* Featured Recipe */
+
+.featured-container{
+    flex-direction:column;
+    text-align:center;
+    padding:25px;
+}
+
+.featured-image img{
+    width:100%;
+    max-width:320px;
+}
+
+.featured-content h3{
+    font-size:28px;
+}
+
+.featured-content p,
+.featured-content ul li{
+    font-size:16px;
+}
+
+/* Cooking Tips */
+
+.tips-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.tip{
+    width:90%;
+    max-width:350px;
+}
+
+/* Statistics */
+
+.stats{
+    flex-direction:column;
+    align-items:center;
+}
+
+.stat h2{
+    font-size:36px;
+}
+
+/* Newsletter */
+
+.newsletter form{
+    flex-direction:column;
+    align-items:center;
+}
+
+.newsletter input{
+    width:90%;
+}
+
+/* Footer */
+
+.footer-container{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
